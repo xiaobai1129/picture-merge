@@ -1,0 +1,23 @@
+---
+
+### .gitignore
+```gitignore
+# 生成的图片和中间文件
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.txt
+
+# 保留需要上传的输入文件
+!left.jpg
+!right.jpg
+!requirements.txt
+
+# 保留所有代码文件
+!*.py
+
+# 其他常见忽略
+__pycache__/
+*.pyc
+.DS_Store
